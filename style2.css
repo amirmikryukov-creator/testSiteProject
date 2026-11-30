@@ -1,0 +1,239 @@
+/* ========================================= */
+/* СТИЛИ ДЛЯ СТРАНИЦЫ КЕЙСОВ (cases.html)    */
+/* ========================================= */
+
+.cases_main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Заголовок страницы */
+.cases_header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cases_header h1 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.cases_header p {
+    color: #cccccc;
+}
+
+/* Навигация по проектам (кнопки-ссылки) */
+.cases_nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.cases_nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 25px;
+    background-color: #210068; /* Твой фиолетовый цвет */
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.cases_nav a:hover {
+    background-color: #8B5CF6; /* Цвет при наведении */
+}
+
+/* Сетка для карточек */
+.cases_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* Карточка проекта */
+.case_card {
+    background-color: #1a1b26; /* Темно-синий фон карточки */
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Эффект при наведении на карточку */
+.case_card:hover {
+    transform: translateY(-5px); /* Карточка приподнимается */
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.2); /* Фиолетовая тень */
+}
+
+/* Картинка внутри карточки */
+.case_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #333; /* Заглушка, если картинки нет */
+    border-bottom: 2px solid #210068;
+}
+
+/* Текстовый блок внутри карточки */
+.case_info {
+    padding: 25px;
+}
+
+.case_info h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.case_info p {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Ссылка "Посмотреть проект" */
+.case_link {
+    display: inline-block;
+    color: #8B5CF6;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.case_link:hover {
+    color: #ffffff;
+}
+
+/* ========================================= */
+/* ИСПРАВЛЕНИЕ СТРАНИЦЫ КЕЙСОВ (cases.html)  */
+/* ========================================= */
+
+/* Делаем фон темным на этой странице */
+.page-cases {
+    background-color: #0d0e15 !important;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Шапка на странице кейсов (чтобы она выглядела как на главной) */
+.page-cases header {
+    padding: 20px 0;
+    border-bottom: 1px solid #333;
+}
+
+.page-cases .container_nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Заголовок страницы (делаем текст белым) */
+.cases_header h1 {
+    color: #ffffff !important;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cases_header p {
+    color: #a0a0a0 !important; /* Светло-серый, чтобы было видно на темном фоне */
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Навигация (кнопки-якоря) */
+.cases_nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.cases_nav a {
+    color: #ffffff !important;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #8B5CF6; /* Фиолетовый цвет */
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.cases_nav a:hover {
+    background-color: #210068;
+}
+
+/* Сетка карточек */
+.cases_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px 20px;
+}
+
+/* Сама карточка */
+.case_card {
+    background-color: #1a1b26 !important;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.case_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.2);
+}
+
+/* Картинка (пока ставим заглушку) */
+.case_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #333;
+    border-bottom: 2px solid #210068;
+}
+
+/* Текст внутри карточки */
+.case_info {
+    padding: 25px;
+}
+
+.case_info h2 {
+    color: #ffffff !important;
+    margin-bottom: 10px;
+}
+
+.case_info p {
+    color: #a0a0a0 !important; /* Серый текст, чтобы читался */
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Ссылка "Посмотреть проект" */
+.case_link {
+    display: inline-block;
+    color: #8B5CF6 !important;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.case_link:hover {
+    color: #ffffff !important;
+}
+
+.btn{
+    width: 100px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: #8B5CF6;
+    color: #ffffff;
+}

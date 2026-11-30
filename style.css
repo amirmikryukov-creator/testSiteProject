@@ -1,0 +1,1225 @@
+body{
+    width: 100%;
+    margin: 0;
+    background-color: #10111B;
+
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Плавный скролл к секциям по якорям */
+html {
+    scroll-behavior: smooth;
+}
+
+/*Сброс отступов по умолчанию*/
+h1, h2, h3, h4, h5, h6, p, a {
+    margin: 0;
+}
+
+h1{
+    line-height: 80px;
+}
+
+h2 {
+    line-height: 30px;
+}
+
+.font_24_bold {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.font_24_reg {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+
+.font_24_sreg {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 400;
+    color: #10111B;
+}
+
+.font_24_sbold {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 24px;
+    font-weight: 700;
+    color: #10111B;
+}
+
+.font_32_bold {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 32px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.font_32_sbold {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 32px;
+    font-weight: 700;
+    color: #10111B;
+}
+
+.font_64_sbold {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 64px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+/*=====================Header=====================*/
+header {
+    width: 100%;
+    margin: 0;
+    background-color: #3B2C5E;
+}
+
+.container_nav {
+    padding: 20px 50px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.container_nav img {
+    width: 93px;
+    height: 93px;
+}
+
+.container_nav nav {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 24px;
+}
+
+.nav_link {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.nav_link:hover{
+    transition: all 0.6s ease-out;
+    color: #d1d1d6;
+}
+
+.btn {
+    width: 206px;
+    height: 48px;
+    text-align: center;
+    border: 0px;
+    border-radius: 6px;
+    color: #FFFFFF;
+    background-color: #8B5CF6;
+    cursor: pointer;
+    transition: all 0.3s ease-out;
+} 
+
+.btn:hover{
+    background-color: #21006B;
+    border: 1px solid #FFFFFF
+}
+
+/*Баннер*/
+.header_banner {
+    padding: 20px 50px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+.header_banner img {
+    width: 450px;
+    height: 500px;
+    object-fit: contain;
+}
+
+.banner_info {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 500px;
+}
+
+@media (min-width: 700px) {
+    .banner_info {
+        width: 50%;
+    }
+}
+
+.banner_speciality {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.banner_info p {
+    line-height: 30px;
+}
+
+.banner_speciality img {
+    width: 50px;
+    height: 50px;
+}
+
+.btns #header_btn_green{
+    margin-right: 20px;
+    background-color: #8B5CF6;
+}
+
+.btns #header_btn_green:hover{
+    background-color: #21006B;
+}
+
+.btns button {
+    text-align: center;
+    width: 320px;
+    height: 68px;
+    border: 0px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #FFFFFF;
+    background-color: #8B5CF6;
+}
+
+/*=====================Main=====================*/
+section {
+    padding: 20px 50px;
+}
+
+/* Отступ при скролле к якорю, чтобы секция не уезжала под шапку */
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+.sec_title h1 {
+    margin-bottom: 12px;
+    line-height: 80px;
+    text-align: center;
+}
+
+.sec_title h2 {
+    text-align: center;
+}
+
+.container_about_me,
+.container_soft-skills,
+.container_hard-skills {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_hard-skills{
+    background-color: #10111B;
+}
+
+.container_hard-skills button{
+    width: 320px;
+    text-decoration: none;
+    padding: 10px 0;
+}
+
+.container_about_me p {
+    text-align: justify;
+}
+
+.container_organisations {
+    background-color: #10111B;
+    color: #FFFFFF;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 50px;
+    align-items: center;
+}
+
+.container_contacts{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contacts{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.header_contacts{
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 500px;
+    gap: 12px;
+}
+
+.icones{
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 16px;
+}
+
+.icones img{
+    width: 48px;
+    height: 48px;
+}
+
+.form{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.form button:hover{
+    transition: all 0.3s ease-out;
+    background-color: #000000;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF
+}
+
+.organisations_carts .cart {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.organisations_carts .cart img{
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.soft-skills_carts{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.soft-skills_carts .cart{
+    padding: 20px;
+    width: 320px;
+    height: 300px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #10111B;
+    background-color: #8B5CF6;
+    border-radius: 6px;
+}
+
+.soft-skills_carts .cart img{
+    width: 60px;
+    height: 60px;
+}
+
+.soft-skills_carts .cart_text{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 12px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+.grid_container{
+    display: grid;
+    grid-template: 300px 300px / 1fr 0.5fr 1fr;
+    gap: 20px;
+    width: 100%;   
+}
+
+.grid_container div{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 20px 50px;
+    border-radius: 6px;
+    background-image: linear-gradient(0.25turn, #21006B, #8B5CF6);
+    color:#FFFFFF
+}
+
+.grid_container div .text{
+    background: transparent;
+}
+
+.grid_container .big_cart1{
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 2;
+}
+
+.grid_container .big_cart1 {
+    /* Сетка (твои оригинальные настройки) */
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 2;
+    
+    /* НАСТРОЙКИ ФОНА */
+    /* Градиент идет снизу вверх (to top). Внизу темнота 0.95, вверху прозрачность */
+    background-image: 
+        linear-gradient(to right, rgba(47, 9, 90, 0.95) 0%, rgba(100, 33, 163, 0.4) 60%, rgba(132, 0, 255, 0) 100%), 
+        url('Assets/Снимок экрана (465).png');
+    
+    background-size: cover;        /* Картинка заполняет весь блок */
+    background-position: center;   /* Центрируем картинку */
+    background-repeat: no-repeat;  /* Отключаем повторение */
+    
+    /* Отступы, чтобы текст не прилипал к краям */
+    padding: 30px 40px; 
+}
+
+.grid_container .big_cart2{
+    grid-row: 2 / span 1;
+    grid-column: 2 / span 2;
+}
+
+.sec_title h3{
+    font-size: 48px;
+    font-weight: 700;
+    text-align: start;
+    margin-bottom: 12px;
+}
+
+.keys{
+    background-color: rgb(209, 209, 209);
+    width: 200px;
+    height: 50px;
+    border: 0px;
+    border-radius: 8px;
+    margin: 0 auto;
+    transition: all 0.3s ease-out;
+}
+
+.keys a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-decoration: none;
+    color: black;
+}
+
+.keys a:hover{
+    transition: all 0.3s ease-out;
+    color: #FFFFFF
+}
+
+.keys:hover{
+    background-color: #3e0faa;
+    border: 1px solid #FFFFFF;
+}    
+
+/* Общий контейнер для списка вопросов */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 700px;
+    width: 100%;
+}
+
+.faq-item {
+    background-color: #e2e2e6;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+.faq-item:hover {
+    background-color: #d4d4d8;
+}
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    color: #333;
+    font-size: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-icon {
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid #666;
+    border-bottom: 2px solid #666;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+    margin-right: 5px;
+}
+
+.faq-item[open] .faq-icon {
+    transform: rotate(-135deg);
+}
+
+.faq-item[open] {
+    background-color: #f4f4f7;
+}
+
+.faq-answer {
+    padding: 0 20px 20px 20px;
+    color: #444;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.faq-answer p {
+    margin: 0;
+}
+
+.faq-wrapper {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 40px !important;
+    margin: 60px 0 !important;
+    box-sizing: border-box !important;
+}
+
+.faq-header {
+    flex: 0 0 auto !important; 
+    width: 400px !important;
+    text-align: left !important;
+    margin-right: auto !important;
+}
+
+.faq-list {
+    flex: 0 0 auto !important;
+    width: 650px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;
+}
+
+.faq-header h2 {
+    color: #ffffff !important;
+    font-size: 42px !important;
+    font-weight: 700 !important;
+    margin: 0 0 15px 0 !important;
+}
+
+.faq-header p {
+    color: #a0a0a0 !important; 
+    font-size: 16px !important;
+    margin: 0 !important;
+}
+
+/* ========================================= */
+/* ПОДВАЛ (FOOTER)                           */
+/* ========================================= */
+
+.footer {
+    background-color: #d1d1d6 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 60px 0 !important;
+    box-sizing: border-box !important;
+}
+
+.footer-container {
+    display: flex !important;
+    justify-content: space-between !important; 
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 100px !important;
+    box-sizing: border-box !important;
+}
+
+.footer-col {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.icons-col {
+    flex: 1 !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
+}
+
+.footer-sparkle {
+    width: 70px !important;
+    margin-bottom: 20px !important;
+}
+
+.footer-socials {
+    display: flex !important;
+    gap: 15px !important;
+}
+
+.footer-socials img {
+    width: 30px !important;
+    height: 30px !important;
+    object-fit: contain !important;
+}
+
+.links-col {
+    flex: 1 !important;
+}
+
+.links-col h4 {
+    color: #000000 !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    margin-bottom: 20px !important;
+    margin-top: 0 !important;
+}
+
+.links-col ul {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+}
+
+.links-col a {
+    color: #333333 !important;
+    text-decoration: none !important;
+    font-size: 16px !important;
+    transition: color 0.3s !important;
+}
+
+.links-col a:hover {
+    color: #000000 !important;
+}
+
+.form input{
+    width: 400px;
+    height: 45px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    background-color: #d1d1d6;
+    border: none;
+    border-radius: 6px;
+}
+
+.form button{
+    width: 200px;
+    height: 45px;
+    background-color: #d1d1d6;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* ========================================= */
+/* ============ БУРГЕР-МЕНЮ =============== */
+/* ========================================= */
+
+/* По умолчанию (десктоп/планшет) бургер скрыт */
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 32px;
+    height: 24px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #FFFFFF;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Анимация в крестик при открытии */
+.burger.active span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+}
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+.burger.active span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
+}
+
+/* ========================================= */
+/* ============ АДАПТИВ ==================== */
+/* ========================================= */
+
+/* ===================== TABLET ≤ 1024px ===================== */
+@media (max-width: 1024px) {
+
+    section,
+    .container_nav,
+    .header_banner {
+        padding: 20px 30px;
+    }
+
+    .container_nav {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .container_nav img {
+        width: 72px;
+        height: 72px;
+    }
+
+    .container_nav nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .btn {
+        width: 170px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .header_banner {
+        gap: 30px;
+    }
+
+    .header_banner img {
+        width: 320px;
+        height: auto;
+        max-height: 320px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    .banner_info {
+        height: auto;
+        gap: 24px;
+    }
+
+    .btns button {
+        width: 260px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .soft-skills_carts {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .soft-skills_carts .cart {
+        width: calc(50% - 10px);
+        min-width: 280px;
+        height: auto;
+        min-height: 260px;
+    }
+
+    .grid_container {
+        grid-template: auto auto / 1fr 1fr;
+        gap: 16px;
+    }
+
+    .grid_container .big_cart1,
+    .grid_container .big_cart2 {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .grid_container div {
+        min-height: 260px;
+        padding: 20px 30px;
+    }
+
+    .organisations_carts .cart img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .container_contacts {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .header_contacts {
+        width: 100%;
+        max-width: 600px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contacts {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .faq-wrapper {
+        flex-direction: column !important;
+        gap: 30px;
+        padding: 0 30px !important;
+        margin: 40px 0 !important;
+    }
+
+    .faq-header,
+    .faq-list {
+        width: 100% !important;
+        max-width: 700px !important;
+    }
+
+    .footer-container {
+        padding: 0 40px !important;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .links-col {
+        flex: 1 1 45% !important;
+    }
+}
+
+/* ===================== ≤ 700px ===================== */
+@media (max-width: 700px) {
+
+    /* --- Шапка: бургер --- */
+    .container_nav {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+        gap: 12px;
+    }
+
+    /* Показываем бургер */
+    .burger {
+        display: flex;
+        order: 2;
+    }
+
+    .container_nav img {
+        order: 1;
+    }
+
+    .container_nav .btn {
+        order: 3;
+    }
+
+    /* Меню — выпадающее, скрыто по умолчанию */
+    .container_nav nav.nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 0;
+        margin: 0;
+
+        background-color: #3B2C5E;
+        border-top: 1px solid rgba(255,255,255,0.15);
+
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease;
+        z-index: 1000;
+    }
+
+    /* Открытое состояние */
+    .container_nav nav.nav-menu.open {
+        max-height: 500px;
+        opacity: 1;
+        pointer-events: auto;
+        padding: 10px 0 16px;
+    }
+
+    /* Ссылки в выпадающем меню */
+    .container_nav nav.nav-menu .nav_link {
+        width: 100%;
+        text-align: center;
+        padding: 14px 0;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .container_nav nav.nav-menu .nav_link:last-child {
+        border-bottom: none;
+    }
+
+    .btn {
+        width: auto;
+        min-width: 160px;
+        height: 42px;
+        padding: 0 16px;
+        font-size: 16px;
+    }
+
+    /* --- Баннер --- */
+    .header_banner {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        gap: 24px;
+    }
+
+    .header_banner img {
+        width: 260px;
+        height: auto;
+        max-height: 260px;
+        object-fit: contain;
+        align-self: center;
+        flex: 0 0 auto;
+    }
+
+    .banner_info {
+        width: 100%;
+        align-items: center;
+        height: auto;
+        gap: 20px;
+    }
+
+    .banner_speciality {
+        justify-content: center;
+    }
+
+    .banner_info p {
+        line-height: 26px;
+        max-width: 520px;
+    }
+
+    .btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .btns #header_btn_green {
+        margin-right: 0;
+    }
+
+    .btns button {
+        width: 100%;
+        max-width: 340px;
+        height: 56px;
+        font-size: 18px;
+    }
+
+    /* --- Заголовки --- */
+    .font_64_sbold,
+    .sec_title h3 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .font_32_bold,
+    .font_32_sbold {
+        font-size: 24px;
+    }
+
+    .font_24_bold,
+    .font_24_reg,
+    .font_24_sreg,
+    .font_24_sbold {
+        font-size: 20px;
+    }
+
+    .sec_title h1 {
+        line-height: 1.2;
+    }
+
+    /* --- Soft skills: одна колонка --- */
+    .soft-skills_carts .cart {
+        width: 100%;
+        max-width: 420px;
+        min-width: 0;
+    }
+
+    /* --- Grid: всё в одну колонку --- */
+    .grid_container {
+        grid-template: auto / 1fr;
+        gap: 14px;
+    }
+
+    .grid_container div {
+        min-height: 220px;
+        padding: 20px;
+    }
+
+    /* --- Организации: картинка + текст в колонку --- */
+    .organisations_carts .cart {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+    }
+
+    .organisations_carts .cart img {
+        width: 200px;
+        height: 200px;
+    }
+
+    /* --- Форма --- */
+    .form input {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* --- Footer --- */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 24px !important;
+        gap: 32px;
+    }
+
+    .icons-col,
+    .links-col {
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+
+    .links-col ul {
+        align-items: center;
+    }
+
+    /* Отступ якоря под мобильную шапку */
+    section[id] {
+        scroll-margin-top: 80px;
+    }
+}
+
+/* ===================== MOBILE ≤ 500px ===================== */
+@media (max-width: 500px) {
+
+    section,
+    .container_nav,
+    .header_banner {
+        padding: 16px;
+    }
+
+    /* Кнопку "Связаться" прячем, чтобы шапка не теснилась */
+    .container_nav .btn {
+        display: none;
+    }
+
+    .container_nav img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .nav_link {
+        font-size: 16px;
+    }
+
+    .header_banner img {
+        width: 200px;
+        height: auto;
+        max-height: 200px;
+        object-fit: contain;
+    }
+
+    .banner_info p {
+        line-height: 24px;
+    }
+
+    .banner_speciality img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .btns button {
+        height: 52px;
+        font-size: 16px;
+    }
+
+    /* --- Заголовки ещё меньше --- */
+    .font_64_sbold,
+    .sec_title h3 {
+        font-size: 30px;
+    }
+
+    .font_32_bold,
+    .font_32_sbold {
+        font-size: 20px;
+    }
+
+    .font_24_bold,
+    .font_24_reg,
+    .font_24_sreg,
+    .font_24_sbold {
+        font-size: 17px;
+    }
+
+    /* --- Карточки навыков --- */
+    .soft-skills_carts .cart {
+        padding: 16px;
+        min-height: 0;
+        height: auto;
+    }
+
+    .soft-skills_carts .cart img {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* --- Grid --- */
+    .grid_container div {
+        min-height: 180px;
+        padding: 16px;
+    }
+
+    /* --- Организации --- */
+    .organisations_carts .cart img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* --- Кнопки "keys" --- */
+    .keys {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .container_hard-skills button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* --- FAQ --- */
+    .faq-wrapper {
+        padding: 0 16px !important;
+        margin: 30px 0 !important;
+    }
+
+    .faq-header h2 {
+        font-size: 30px !important;
+    }
+
+    .faq-item summary {
+        padding: 14px 16px;
+        font-size: 15px;
+    }
+
+    .faq-answer {
+        padding: 0 16px 16px 16px;
+        font-size: 14px;
+    }
+
+    /* --- Footer --- */
+    .footer {
+        padding: 40px 0 !important;
+    }
+
+    .footer-container {
+        padding: 0 16px !important;
+    }
+
+    .footer-sparkle {
+        width: 50px !important;
+    }
+
+    .form input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .form button {
+        width: 100%;
+        max-width: 260px;
+        height: 42px;
+    }
+}
+
+/* ===================== ≤ 360px ===================== */
+@media (max-width: 360px) {
+
+    .font_64_sbold,
+    .sec_title h3 {
+        font-size: 26px;
+    }
+
+    .header_banner img {
+        width: 160px;
+        height: auto;
+        max-height: 160px;
+        object-fit: contain;
+    }
+
+    .btns button {
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .container_nav img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .faq-header h2 {
+        font-size: 26px !important;
+    }
+}

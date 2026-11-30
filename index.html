@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О себе</title>
+    <link rel="stylesheet" href="style.css">
+    <!--Ссылки взяты из fonts.google.com - Гугл шрифты-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=spxOOk8FCNn7WpcFoDtq35I6ycDGwl9Ufk0ImdnBYkJ4YulvxEKfRafOUv9R1V81ekI_f5fPuiloVOdf-G9DnEeaf7wpcdrNQfVQFmRtctloga5YL0o6J5c28v8dwJ_t0RM8LYDJ5Y6jSFcxnPkWtb2QAQq49slPIDLiBblvCeyeH5PR144Bh7VVd-IxnJmg2xEXx3ZPsAwCJ8so52wUmZFv0o0PTFwLu3m29WeJUtND6go3L7QCQyUQefRyHXWg10Vq-_IWH1W5KVUckMDjyx0Ar6-u2-cngaq8CtWgxQxa5Kn32DW_PkRyW1KgeD8i81BW71oyTK54Kj9e2mLlaa9bGG9yB_Bw4C0UVa-KTkEB6I2aGQmDyHZTLw1cGx1wcmaeZWv6c8QDnnvd-yBDExdM7B4-57ISiBZuk8VWADVYdVg4lSN1CfljZVzDDV7FGCCF73ri5sb8Yfddl0G3taR967XH8gY-9vjBBtH3UkyR-UyHXHYBX0ndmPEO2WQIs6sGQKFE4vEtn8VCcMywzXHqCZ5QIf2IVMNpJtbxSmCviXwOMNhlY42Nxx4DA4yIf5hB9KDur4uwjG_auG1QGbVCXvRlkYmnArVkDpKLjEX4bzS7akzTKpX6MZjrYOAa9S7h1y0QbXIhRO0dT1zjdABlDqU7qspa_i-hwctKnxH5M4JtPn3FUGa8hEm3s5yyjovy_M3M882hb8oHd7kbPqy85sNd7KnXtoPIUgq8UYE96JNc-GTDNVsLV--gfAWqtK3DddNUOvbP8vjmW1B8GyAAmAhvyF6_502p_Gbzn5CcsNf7kdUC6rAxafUKl0rnTprBiVUSjJsWe48rOKI5a-QdIITeNMNkbwFPYJkIhFEj7YZC_f2apLrg67ZXa27xETfhBcbevJBdhkZVZ14FVQ" charset="UTF-8"></script></head>
+<body>
+    <!--Шапка с навигацией и баннером-->
+    <header>
+        <!--Навигация: логотип, ссылки и кнопка-->
+        <div class="container_nav">
+            <img src="Assets/Pic. иконка.png" alt="logo">
+
+    <!-- Бургер-кнопка (видна только на мобилке) -->
+            <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Меню -->
+            <nav class="nav-menu">
+                <a class="nav_link" href="#about">About me</a>
+                <a class="nav_link" href="#soft">Soft skills</a>
+                <a class="nav_link" href="#hard">Hard skills</a>
+                <a class="nav_link" href="#org">Organisations</a>
+                <a class="nav_link" href="#contacts">Contacts</a>
+                <a class="nav_link" href="#faq">FAQ</a>
+            </nav>
+
+            <button class="btn">Связаться</button>
+        </div>
+        <!--Баннер: основная информация, целевое действие и ваше фото-->
+        <div class="header_banner">
+            <div class="banner_info">
+                <div class="banner_speciality">
+                    <img src="Assets/Программист (1).png" alt="Специальность: Программист">
+                    <h2 class="font_32_bold">Программист</h2>
+                </div>
+                <h1 class="font_64_sbold">Микрюков Амир Андреевич</h1>
+                <p class="font_24_reg">Изучаю программирование и веб-разработку, создаю видеомонтажи и развиваюсь в сфере цифровых технологий. Люблю осваивать новые инструменты и превращать идеи в интересные проекты.</p>
+                <div class="btns">
+                    <button type="button" class="btn font_24_reg" id="header_btn_green">Связаться</button>
+                    <button type="button" class="btn font_24_reg">Кейсы</button>
+                </div>
+            </div>
+            <img src="Assets/Моё фото1.jfif" alt="Моё фото">
+        </div>
+    </header>
+    <main>
+        <section class="container_organisations">
+            <a href="" name="org"></a>
+            <h2 class="font_32_bold">Организации-партнёры моих проектов</h2>
+            <div class="organisations_carts">
+                <div class="cart">
+                    <img src="Assets/Академия.webp" alt="Академия">
+                </div>
+            </div>
+        </section>
+
+        <section class="container_about_me">
+            <div class="sec_title">
+                <a href="" name="about"></a>
+                <h1 class="font_64_sbold">About me</h1>
+                <h2 class="font_32_bold">Кто я и чем занимаюсь</h2>
+            </div>
+            <p class="font_24_reg">Меня интересуют современные технологии, IT и создание цифровых проектов. Я люблю изучать новые направления, осваивать полезные инструменты и превращать собственные идеи в реальные проекты. Постоянно развиваюсь, экспериментирую и стараюсь совершенствовать свои навыки.
+
+Я занимаюсь программированием, изучаю алгоритмы и учусь решать различные задачи с помощью кода. Также интересуюсь веб-разработкой и созданием сайтов: работаю в Figma, разрабатываю дизайн интерфейсов, продумываю структуру страниц и уделяю внимание удобству использования и визуальной составляющей.
+
+Ещё одно направление, которым я увлекаюсь, — видеомонтаж и анимация. Работаю в Adobe After Effects, создаю динамичные видеоролики, использую визуальные эффекты, переходы, текстовую анимацию и цветокоррекцию. Мне нравится экспериментировать со стилями и создавать оригинальный визуальный контент.
+
+Помимо IT и творчества, важную часть моей жизни занимает спорт. Уже 4 года я профессионально занимаюсь лёгкой атлетикой, регулярно тренируюсь и участвую в соревнованиях. Вместе со своей командой я становился победителем соревнований республиканского уровня. Спорт научил меня дисциплине, упорству, ответственности и умению работать в команде.
+
+Я считаю себя целеустремлённым и любознательным человеком, который не боится пробовать новое и учиться на собственном опыте. Мне нравится находить нестандартные решения, работать над интересными задачами и доводить начатое до результата.
+
+В будущем я хочу продолжать развиваться в сфере IT, углублять знания в программировании и веб-разработке, совершенствовать навыки видеомонтажа и создавать всё более интересные и качественные проекты. Для меня каждый новый проект — это возможность получить опыт, раскрыть свой потенциал и стать лучше.</p>
+        </section>
+
+
+        <section class="container_soft-skills">
+            <div class="sec_title">
+                <a href="" name="soft"></a>
+                <h1 class="font_64_sbold">Soft Skills</h1>
+                <h2 class="font_32_bold">Мои гибкие навыки</h2>
+            </div>
+            <div class="soft-skills_carts">
+                <div class="cart">
+                    <img src="Assets/Vector3.png" alt="Креативность">
+                    <div class="cart_text">
+                        <h3 class="font_32_sbold">Креативность </h3>
+                        <p class="font_24_sreg">Люблю придумывать визуальные решения и экспериментировать с эффектами.</p>
+                    </div>
+                </div>
+                <div class="cart">
+                    <img src="Assets/Vector.png" alt="Стремление к обучению">
+                    <div class="cart_text">
+                        <h3 class="font_32_sbold">Стремление к обучению </h3>
+                        <p class="font_24_sreg">Изучаю новые программы, языки программирования и инструменты.</p>
+                    </div>
+                </div>
+                <div class="cart">
+                    <img src="Assets/Vector2.png" alt="Решение задач">
+                    <div class="cart_text">
+                        <h3 class="font_32_sbold">Решение задач </h3>
+                        <p class="font_24_sreg">Стараюсь разобраться в проблеме и найти рабочее решение.</p>
+                    </div>
+                </div>
+                <div class="cart">
+                    <img src="Assets/Group3.png" alt="Настойчивость">
+                    <div class="cart_text">
+                        <h3 class="font_32_sbold">Настойчивость </h3>
+                        <p class="font_24_sreg">Готов улучшать результат, исправлять ошибки и пробовать снова.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container_hard-skills">
+            <div class="sec_title">
+                <a href="" name="hard"></a>
+                <h1 class="font_64_sbold">Hard Skills</h1>
+                <h2 class="font_32_bold">Мои профессиональные навыки</h2>
+            </div>
+            <div class="grid_container">
+                <div class="big_cart1">
+                    <div class="text">
+                        <h3>HTML / CSS</h3>
+                        <p class="font_24_reg">Создание веб-страниц, оформление элементов и работа с адаптивным дизайном.</p>
+                    </div>
+                </div>
+                <div class="min_cart1">
+                    <div class="text">
+                        <h3>C++ / Python</h3>
+                        <p class="font_24_reg">Изучение синтаксиса, решение алгоритмических задач и написание программ.</p>
+                    </div>
+                </div>
+                <div class="min_cart2">
+                    <div class="text">
+                        <h3>After Effects</h3>
+                        <p class="font_24_reg">Создание видео с эффектами, переходами, анимацией текста и цветокоррекцией.</p>
+                    </div>
+                </div>
+                <div class="big_cart2">
+                    <div class="text">
+                        <h3>Веб-разработка</h3>
+                        <p class="font_24_reg">Развитие алгоритмического мышления и поиск эффективных решений задач.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="keys">
+                <a href="#">Все кейсы</a>
+            </div>
+        </section>
+
+        <section class="faq-wrapper">
+            <a href="" name="faq"></a>
+            <div class="faq-header">
+                <h2>FAQ Section</h2>
+                <p>Частые вопросы обо мне и что я могу предложить</p>
+            </div>
+    
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>
+                        <span>1. Какими направлениями я занимаюсь?</span>
+                        <span class="faq-icon"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Я изучаю программирование, создание сайтов и видеомонтаж, постоянно развивая свои навыки.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>2. Какие технологии я использую?</span>
+                        <span class="faq-icon"></span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Работаю с HTML и CSS, изучаю программирование и использую инструменты для создания видеомонтажа</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>3. Какие навыки я хочу развить?</span>
+                        <span class="faq-icon"></span>
+                    </summary>
+                <div class="faq-answer">
+                    <p>Хочу углубить знания в программировании, научиться создавать современные сайты и улучшить навыки видеомонтажа.</p>
+                </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>
+                        <span>4. Какие у меня планы на будущее?</span>
+                        <span class="faq-icon"></span>
+                    </summary>
+                <div class="faq-answer">
+                    <p>Хочу развиваться в IT и дизайне, создавать интересные проекты и осваивать новые технологии.</p>
+                </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="container_contacts">
+            <div class="contacts">
+                
+                <div class="header_contacts">
+                    <a href="" name="contacts"></a>
+                    <h1 class="font_64_sbold">Контакты</h1>
+                     <div class="icones">
+                        <img src="Assets/telegram2.png" alt="Телеграмм">
+                        <img src="Assets/vk2.png" alt="ВКонтакте">
+                        <img src="Assets/mail2.png" alt="Почта">
+                        <img src="Assets/phone2.png" alt="Телефон">
+                     </div>
+                      <p class="font_24_reg">По всем вопросам, включая вопросы сотрудничества вы можете написать мне в социальных сетях или отправить форму обратной связи. Я свяжусь с вами в ближайшие 24 часа с момента отправки. </p>
+                </div>
+            </div>
+            <div class="form">
+                <h1 class="font_64_sbold">Форма связи </h1>
+                <input type="text" name="fio" id="input_fio" placeholder="ФИО" required>
+                <input type="email" name="email" id="input_email" placeholder="Почта" required>
+                <input type="tel" name="telefon" id="input_tel" placeholder="Номер телефона" required>
+                <input type="tema" name="tema" id="input_tema" placeholder="Тема вопроса" required>
+                <input type="tel" name="question" id="input_question" placeholder="Вопрос" required>
+                <button>Отправить</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-container">
+        
+        <!-- Левая часть (Иконки) -->
+                <div class="footer-col icons-col">
+                    <img src="Assets/Pic. иконка.png" alt="Sparkle" class="footer-sparkle"> <!-- Если есть картинка звездочки, оставь, если нет - удали -->
+                    <div class="footer-socials">
+                        <a href="#"><img src="Assets/telegram2.png" alt="Telegram"></a>
+                        <a href="#"><img src="Assets/vk2.png" alt="VK"></a>
+                        <a href="#"><img src="Assets/mail2.png" alt="Mail"></a>
+                        <a href="#"><img src="Assets/phone2.png" alt="Phone"></a>
+                    </div>
+                </div>
+
+        <!-- Центральная часть (Навигация 1) -->
+                <div class="footer-col links-col">
+                    <h4>Что я могу</h4>
+                    <ul>
+                        <li><a href="#about">About me</a></li>
+                        <li><a href="#hard">Hard Skills</a></li>
+                        <li><a href="#soft">Soft Skills</a></li>
+                        <li><a href="#">Какая я игра?</a></li>
+                        <li><a href="keys.html">Кейсы</a></li>
+                    </ul>
+                </div>
+
+        <!-- Правая часть (Навигация 2) -->
+                <div class="footer-col links-col">
+                    <h4>Что можете вы</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Сотрудничество</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <footer></footer>
+    <script>
+    const burger = document.querySelector('.burger');
+    const navMenu = document.querySelector('.nav-menu');
+
+    burger.addEventListener('click', () => {
+        burger.classList.toggle('active');
+        navMenu.classList.toggle('open');
+        const expanded = burger.getAttribute('aria-expanded') === 'true';
+        burger.setAttribute('aria-expanded', String(!expanded));
+    });
+
+    // Закрывать меню при клике по ссылке
+    document.querySelectorAll('.nav-menu .nav_link').forEach(link => {
+        link.addEventListener('click', () => {
+            burger.classList.remove('active');
+            navMenu.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    // Закрывать при клике вне меню
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.container_nav')) {
+            burger.classList.remove('active');
+            navMenu.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+        }
+    });
+</script>
+</body>
+</html>
